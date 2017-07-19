@@ -24,7 +24,7 @@ Within those four sections, every item in the TreeBASE2 database can be de-refer
 Searching
 ---------
 
-The TreeBASE website can be searched using a subset of constructs from the [CQL](http://www.loc.gov/standards/sru/specs/cql.html) specification. Specifically, the [predicates listed here with an asterisk](http://spreadsheets.google.com/pub?key=rL--O7pyhR8FcnnG5-ofAlw) can be used in statements in the site section they apply to, such that, for example a taxon can be retrieved by its NCBI ID like so:
+The TreeBASE website can be searched using a subset of constructs from the [CQL](http://www.loc.gov/standards/sru/specs/cql.html) specification. Specifically, the [predicates listed here with an asterisk](https://docs.google.com/spreadsheets/d/e/2PACX-1vTJxbHe0r0zQ_raeXQACo2tycM0MtYVRj-Ob6O0G1FISBRLWM_uBpAikNrQZfYn2x2O3y-wSK84NPs-/pubhtml) can be used in statements in the site section they apply to, such that, for example a taxon can be retrieved by its NCBI ID like so:
 
     /taxon/find?query=tb.identifier.ncbi=<ncbi taxon id>
 
