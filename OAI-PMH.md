@@ -1,8 +1,9 @@
 Metadata Harvesting Service
 ---------------------------
 
-Metadata on TreeBASE records can be acquired programmatically through an OAI-PMH service.
-The behavior and extent of metadata served is under development and subject to change.
+Metadata on TreeBASE records can be acquired programmatically through an [OAI-PMH](http://www.openarchives.org/pmh/) 
+service. The behavior and extent of metadata served is 
+[under development](https://github.com/TreeBASE/treebase/tree/master/oai-pmh_data_provider) and subject to change. 
 The service responds to the following verbs:
 
 - http://treebase.org/treebase-web/top/oai?verb=Identify
