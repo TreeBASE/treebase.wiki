@@ -35,8 +35,10 @@ automated provisioning of servers.
 
 ### Technical documentation for admins
 The compiled artifacts are deployed by a [provisioning module](https://github.com/naturalis/role_treebase)
-for Puppet, so that a new server can be bootstrapped easily. Potentially, an admin might also be
-interested in [setting up a server environment](https://github.com/TreeBASE/treebase/blob/master/INSTALL.md)
+for Puppet, so that a new server can be bootstrapped and 
+[deployed](https://github.com/TreeBASE/treebase/blob/master/DEPLOYING.md) easily. Potentially, an admin 
+might also be interested in 
+[setting up a server environment](https://github.com/TreeBASE/treebase/blob/master/INSTALL.md)
 that can be used for loading data files. This functionality was developed for loading Nexus data files
 such as existed in TreeBASE v.1 and is probably no longer needed: data loading is now done by
 reading a postgres dump. In any case, the document on 
